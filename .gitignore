@@ -1,0 +1,19 @@
+# Dataset and Large Files
+unwanted/
+archive/
+archive*/
+TEST/
+
+# Python and System Files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Environment and Dependencies
+node_modules/
+.env
+.venv
+env/
+venv/
